@@ -17,3 +17,18 @@ export const postMysqlController = async (req, res, next) => {
         next(error);
     }
 };
+
+export const getMysqlController = async (req, res, next) => {
+    try {
+        const { question } = req.query;
+        const result = await queryMysqlService(question);
+
+        res.status(StatusCodes.OK).json({
+            success: true,
+            message: 'Query answered successfully.',
+            data: result,
+        });
+    } catch (error) {
+        next(error);
+    }
+};
