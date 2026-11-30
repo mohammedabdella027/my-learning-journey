@@ -1,6 +1,9 @@
 import { StatusCodes } from 'http-status-codes';
 import { getUploadedText } from '../../../utils/ingest-text.js';
-import { ingestMysqlService } from '../service/mysql.service.js';
+import { 
+    ingestMysqlService, 
+    queryMysqlService
+} from '../service/mysql.service.js';
 
 export const postMysqlController = async (req, res, next) => {
     try {
