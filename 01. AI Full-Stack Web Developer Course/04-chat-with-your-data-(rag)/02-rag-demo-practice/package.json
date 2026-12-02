@@ -5,6 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
+    "chroma": "npx chroma run --path ./chroma-data",
     "dev": "nodemon index.js"
   },
   "keywords": [],
