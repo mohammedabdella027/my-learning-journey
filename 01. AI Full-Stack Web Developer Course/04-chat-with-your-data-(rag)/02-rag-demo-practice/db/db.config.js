@@ -7,7 +7,7 @@ dotenv.config();
 // DB connection settings, read from env with sensible local defaults
 export const dbConfig = {
   host: process.env.DB_HOST || 'localhost',
-  port: Number(process.env.DB_PORT || 3306),
+  port: Number(process.env.DB_PORT || 3000),
   user: process.env.DB_USER || 'root',
   password: process.env.DB_PASS || '',
   database: process.env.DB_NAME || 'evangadi_demo',
