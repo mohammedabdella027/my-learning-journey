@@ -10,9 +10,9 @@
 
 // ------SOLVING WITH JS
 
-// function hello() {
-//     return "hello edabit.com"
-// }
+function hello() {
+    return "hello edabit.com"
+}
 
 // ----------------------------------------------
 
@@ -29,10 +29,10 @@
 // Don't forget to return the result.
 
 // // ------SOLVING WITH JS
-// function sumTwoNum(a, b) {
-//     return a + b;
-// }
-// console.log(sumTwoNum(3, 4));
+function sumTwoNum(a, b) {
+    return a + b;
+}
+console.log(sumTwoNum(3, 4));
 
 // -------------------------------------
 
@@ -61,18 +61,18 @@
 
 // ---------- Pesudo code to JS------
 
-// let frames = (x, y) => {
-//     if (isNaN (x) || isNaN (y)) return "please provide only numbers";
+let frames = (x, y) => {
+    if (isNaN (x) || isNaN (y)) return "please provide only numbers";
 
-//     // let yValue = y;
-//     yValue = y * 60;
+    // let yValue = y;
+    yValue = y * 60;
 
-//     return (x * yValue + " frame");
-// }
+    return (x * yValue + " frame");
+}
 
-// console.log(frames(1, 1));
-// console.log(frames(10, 1));
-// console.log(frames(10, 25));
+console.log(frames(1, 1));
+console.log(frames(10, 1));
+console.log(frames(10, 25));
 
 // ------- QUESTION FIVE / (Two Makes Ten) -------
 
@@ -105,16 +105,16 @@
 
 // ---------- Pesudo code to JS------
 
-// let makesTen = (a, b) => {
-//     if (a && b == 10) {
-//         return "true"
-//     } else if (parseFloat(a) + parseFloat(b) == 10) {
-//         return "true"
-//     } else {
-//     return "false"
-//     };
-// }
-// console.log(makesTen(1, 9));
+let makesTen = (a, b) => {
+    if (a && b == 10) {
+        return "true"
+    } else if (parseFloat(a) + parseFloat(b) == 10) {
+        return "true"
+    } else {
+    return "false"
+    };
+}
+console.log(makesTen(1, 9));
 
 // ------- QUESTION SIX / (Movie Theatre Admittance) -------
 
@@ -149,15 +149,15 @@
 
 // ---------- Pesudo code to JS------
 
-// let acceptIntoMovie = (age, isSupervised) => {
-//     if (age >= 15 || isSupervised) {
-//         return "true"
-//     } else if (isNaN (age) || isNaN (isSupervised)) return "please provide only numbers"
-//     else {
-//         return "false"
-//     };
-// }
-// console.log(acceptIntoMovie(5, true));
+let acceptIntoMovie = (age, isSupervised) => {
+    if (age >= 15 || isSupervised) {
+        return "true"
+    } else if (isNaN (age) || isNaN (isSupervised)) return "please provide only numbers"
+    else {
+        return "false"
+    };
+}
+console.log(acceptIntoMovie(5, true));
 
 // ------- QUESTION SEVEN / (Century Crisis) -------
 
@@ -188,20 +188,20 @@
 
 // ---------- Pesudo code to JS------
 
-// let futurePeople = (population, n) => {
-//     if (isNaN (population) || isNaN (n)) return "please provide only numbers";
-//     n = n * 360;
-//     return (parseFloat (population) + parseFloat (n) + " people");
-// }
-// console.log(futurePeople(256, 2));
+let futurePeople = (population, n) => {
+    if (isNaN (population) || isNaN (n)) return "please provide only numbers";
+    n = n * 360;
+    return (parseFloat (population) + parseFloat (n) + " people");
+}
+console.log(futurePeople(256, 2));
 
-// function futurePeople(population, n) {
-//     for (let i = 1; i <= 360; i++) {
-//     population = population + n;
-// }
-// return population;
-// }
-// console.log(futurePeople(2, 45));
+function futurePeople(population, n) {
+    for (let i = 1; i <= 360; i++) {
+    population = population + n;
+}
+return population;
+}
+console.log(futurePeople(2, 45));
 
 // ------- QUESTION EIGHT / (Find Out the Leap Year) -------
 
@@ -228,13 +228,13 @@
 
 // ---------- Pesudo code to JS------
 
-// let leapYear = (year) => {
-//     if (year % 4 !== 0) return false;
-//     if (year % 100 !== 0) return true
-//     if (year % 400 === 0) return true;
-//     return false;
-// }
-// console.log(leapYear(2021));
+let leapYear = (year) => {
+    if (year % 4 !== 0) return false;
+    if (year % 100 !== 0) return true
+    if (year % 400 === 0) return true;
+    return false;
+}
+console.log(leapYear(2021));
 
 // -------------------------------------
 
@@ -265,10 +265,10 @@
 
 // ---------- Pesudo code to JS------
 
-// let stackBoxes = (n) => {
-//     return n ** 2;
-// }
-// console.log(stackBoxes(4));
+let stackBoxes = (n) => {
+    return n ** 2;
+}
+console.log(stackBoxes(4));
 
 // -------------------------------------
 
@@ -296,14 +296,14 @@
 
 // ---------- Pesudo code to JS------
 
-// let middleEarth = (arr) => {
-//     for (let i = 0; i < arr.length; i++) {
-//         if (arr[i] === "Sam" && arr[i + 1] === "Frodo")return true;
-//         if (arr[i] === "Frodo" && arr[i + 1] === "Sam") return true;
-//     }
-//     return false;
-// }
-// console.log(middleEarth(arr = ["Frodo", "Saruman", "Sam"]));
+let middleEarth = (arr) => {
+    for (let i = 0; i < arr.length; i++) {
+        if (arr[i] === "Sam" && arr[i + 1] === "Frodo")return true;
+        if (arr[i] === "Frodo" && arr[i + 1] === "Sam") return true;
+    }
+    return false;
+}
+console.log(middleEarth(arr = ["Frodo", "Saruman", "Sam"]));
 
 // -------------------------------------------------------------------------------EASY----------------------------------------------------------------------------------------------
 
@@ -329,16 +329,16 @@
 
 // ---------- Pesudo code to JS------
 
-// let addUp = (n) => {
-//     if (n <= 0 || n > 1000) return "please, provide only any positive number between 1 and 1000."
-//     let sum;
-//     sum = 0;
-//     for (let i = 1; i <= n; i++) {
-//         sum += i;
-//     }
-//     return sum;
-// }
-// console.log(addUp(1000));
+let addUp = (n) => {
+    if (n <= 0 || n > 1000) return "please, provide only any positive number between 1 and 1000."
+    let sum;
+    sum = 0;
+    for (let i = 1; i <= n; i++) {
+        sum += i;
+    }
+    return sum;
+}
+console.log(addUp(1000));
 
 // ------- QUESTION TWELLVE / (Recursion to Repeat a String n Number of Times) -------
 
@@ -366,24 +366,24 @@
 
 // ---------- Pesudo code to JS------
 
-// let repetition = (txt, n) => {
-//     if (n < 0) return "please, provide only positive number"
+let repetition = (txt, n) => {
+    if (n < 0) return "please, provide only positive number"
 
-//     allTxt = "";
+    allTxt = "";
 
-//     for (i = 1; i <= n; i++) {
-//         allTxt += txt;
-//     }
-//     return allTxt;
-// }
-// console.log(repetition("abb", 5))
+    for (i = 1; i <= n; i++) {
+        allTxt += txt;
+    }
+    return allTxt;
+}
+console.log(repetition("abb", 5))
 
 // -------- OR WITH JS METHOD -------
 
-// function repetition2 (txt, n) {
-//     return txt.repeat(n);
-// }
-// console.log(repetition2("ab",3))
+function repetition2 (txt, n) {
+    return txt.repeat(n);
+}
+console.log(repetition2("ab",3))
 
 // ------- QUESTION TWELLVE / (Return the Highest and Lowest Numbers) -------
 
