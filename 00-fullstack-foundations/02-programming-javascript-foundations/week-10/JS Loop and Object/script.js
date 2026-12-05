@@ -7,23 +7,23 @@
 
 // --- Using For loop
 
-// function firstInt () {
-//     for (let i = 1; i <= 10; i++){
-//         console.log("Number " + i)
-//     }
-// }
-// firstInt();
+function firstInt () {
+    for (let i = 1; i <= 10; i++){
+        console.log("Number " + i)
+    }
+}
+firstInt();
 
 // --- Using While loop
 
-// let firstInt2 = () => {
-//     i = 1;
-//     while (i <= 10){
-//         console.log("number " + i);
-//         i++
-//     }
-// }
-// firstInt2();
+let firstInt2 = () => {
+    i = 1;
+    while (i <= 10){
+        console.log("number " + i);
+        i++
+    }
+}
+firstInt2();
 
 // -----------------------------------------------
 
@@ -40,29 +40,29 @@
 
 // --- Using For loop
 
-// let sumFive = (x) => {
-//     if (typeof x != "number") return console.log("only number");
+let sumFive = (x) => {
+    if (typeof x != "number") return console.log("only number");
 
-//     for (let i = 1; i <= 5; i++) {
-//         sum = x + i;
-//         console.log(sum)
-//     };
-// }
-// sumFive(7);
+    for (let i = 1; i <= 5; i++) {
+        sum = x + i;
+        console.log(sum)
+    };
+}
+sumFive(7);
 
 // --- Using While loop
 
-// function sumFive (y) {
-//     if (typeof y != "number") return console.log("only number");
+function sumFive (y) {
+    if (typeof y != "number") return console.log("only number");
 
-//     i = 1
-//     while (i <= 5) {
-//         sum = y + i;
-//         console.log(sum)
-//         i++
-//     }
-// }
-// sumFive(7);
+    i = 1
+    while (i <= 5) {
+        sum = y + i;
+        console.log(sum)
+        i++
+    }
+}
+sumFive(7);
 
 // -----------------------------------------------
 
@@ -73,32 +73,32 @@
 
 // --- Using For loop
 
-// let sumFive = (x) => {
-//     if (typeof x != "number") return console.log("only number");
+let sumFive = (x) => {
+    if (typeof x != "number") return console.log("only number");
 
-//     var result = 0;
+    var result = 0;
 
-//     for (let i = 1; i <= 10; i++) {
-//         result += x + i;
-//     }
-//     console.log(result);
-// }
-// sumFive(7);
+    for (let i = 1; i <= 10; i++) {
+        result += x + i;
+    }
+    console.log(result);
+}
+sumFive(7);
 
 // --- Using For While
 
-// function sumFive (y) {
-//     if (typeof y != "number") return console.log("only number");
+function sumFive (y) {
+    if (typeof y != "number") return console.log("only number");
 
-//     let total = 0;
-//     i = 1;
-//     while (i <= 10) {
-//         total += y + i;
-//         i++
-//     }
-//     console.log(total)
-// }
-// sumFive(7);
+    let total = 0;
+    i = 1;
+    while (i <= 10) {
+        total += y + i;
+        i++
+    }
+    console.log(total)
+}
+sumFive(7);
 
 // -----------------------------------------------
 
@@ -113,23 +113,23 @@
 
 // --- Using For loop
 
-// let listArray = (a) => {
-//     for (let i = 0; i < a.length; i++) {
-//         console.log(a[i]);
-//     }
-// }
-// listArray(a = [1, "Hello", 8, 44]);
+let listArrays = (a) => {
+    for (let i = 0; i < a.length; i++) {
+        console.log(a[i]);
+    }
+}
+listArrays(a = [1, "Hello", 8, 44]);
 
 // --- Using While loop
 
-// let listArray = (a) => {
-//     i = 0;
-//     while (i < a.length) {
-//         console.log(a[i])
-//         i++
-//     };
-// }
-// listArray(a = [1, "Hello", 8, 44]);
+let listArray = (a) => {
+    i = 0;
+    while (i < a.length) {
+        console.log(a[i])
+        i++
+    };
+}
+listArray(a = [1, "Hello", 8, 44]);
 
 // -----------------------------------------------
 
@@ -143,10 +143,10 @@
 
 // --- Solution
 
-// let listArray = (a) => {
-//     console.log(a.length)
-// }
-// listArray(a = [1, "Hello", 8, 44, "bye"]);
+let listsArray = (a) => {
+    console.log(a.length)
+}
+listsArray(a = [1, "Hello", 8, 44, "bye"]);
 
 // -----------------------------------------------
 
@@ -158,27 +158,27 @@
 
 // --- Using For loop
 
-// let addArray = (arr) => {
-//     result = 0;
-//     for (let i = 0; i < arr.length; i++) {
-//         result += arr[i];
-//     }
-//     console.log(result);
-// }
-// addArray(arr = [5, 6, 99, 8, 76, 4, 68, 44]);
+let addArray = (arr) => {
+    result = 0;
+    for (let i = 0; i < arr.length; i++) {
+        result += arr[i];
+    }
+    console.log(result);
+}
+addArray(arr = [5, 6, 99, 8, 76, 4, 68, 44]);
 
 // --- Using While loop
 
-// function addArray (arr) {
-//     result = 0;
-//     i = 0;
-//     while (i < arr.length) {
-//         result += arr[i];
-//         i++;
-//     }
-//     console.log(result);
-// }
-// addArray(arr = [5, 6, 99, 8, 76, 4, 68, 44]);
+function addArray (arr) {
+    result = 0;
+    i = 0;
+    while (i < arr.length) {
+        result += arr[i];
+        i++;
+    }
+    console.log(result);
+}
+addArray(arr = [5, 6, 99, 8, 76, 4, 68, 44]);
 
 // -----------------------------------------------
 
@@ -192,37 +192,37 @@
 
 // --- Using For loop
 
-// function subEvenOdd (arr) {
-//     addedEven = 0;
-//     addedOdd = 0;
+function subEvenOdd (arr) {
+    addedEven = 0;
+    addedOdd = 0;
 
-//     for (i = 0; i < arr.length; i++) {
-//         if (arr[i] % 2 === 0) {
-//             addedEven += arr[i];
-//         } else addedOdd += arr[i];
-//     }
+    for (i = 0; i < arr.length; i++) {
+        if (arr[i] % 2 === 0) {
+            addedEven += arr[i];
+        } else addedOdd += arr[i];
+    }
 
-//     return addedEven - addedOdd;
-// }
-// console.log(subEvenOdd(arr=[5, 6, 99, 8, 76, 4, 68, 44]));
+    return addedEven - addedOdd;
+}
+console.log(subEvenOdd(arr=[5, 6, 99, 8, 76, 4, 68, 44]));
 
 // --- Using While loop
 
-// function subEvenOdd (arr) {
-//     addedEven = 0;
-//     addedOdd = 0;
+function subEvenOdd (arr) {
+    addedEven = 0;
+    addedOdd = 0;
 
-//     i = 0;
-//     while (i < arr.length) {
-//         if (arr[i] % 2 === 0) {
-//             addedEven += arr[i];
-//         } else addedOdd += arr[i];
+    i = 0;
+    while (i < arr.length) {
+        if (arr[i] % 2 === 0) {
+            addedEven += arr[i];
+        } else addedOdd += arr[i];
 
-//         i++
-//     }
-//     return addedEven - addedOdd;
-// }
-// console.log(subEvenOdd(arr=[5, 6, 99, 8, 76, 4, 68, 44]));
+        i++
+    }
+    return addedEven - addedOdd;
+}
+console.log(subEvenOdd(arr=[5, 6, 99, 8, 76, 4, 68, 44]));
 
 // -----------------------------------------------
 
@@ -245,23 +245,23 @@
 
 // --- Using For loop
 
-// function jumpOne (arr) {
-//     for (let i = 0; i < arr.length; i = i + 2){
-//         console.log(arr[i]);
-//     }
-// }
-// jumpOne(arr=[11, "Sam", 3, 7, "car"]);
+function jumpOne (arr) {
+    for (let i = 0; i < arr.length; i = i + 2){
+        console.log(arr[i]);
+    }
+}
+jumpOne(arr=[11, "Sam", 3, 7, "car"]);
 
 // --- Using While loop
 
-// function jumpOne (arr) {
-//     i = 0;
-//     while (i < arr.length) {
-//         console.log(arr[i]);
-//         i += 2;
-//     }
-// }
-// jumpOne(arr=[11, "Sam", 3, 7, "car"]);
+function jumpOne (arr) {
+    i = 0;
+    while (i < arr.length) {
+        console.log(arr[i]);
+        i += 2;
+    }
+}
+jumpOne(arr=[11, "Sam", 3, 7, "car"]);
 
 
 
@@ -287,13 +287,13 @@
 
 //--------
 
-// let sampleArray = [5, 6, 99, 8, 76, 4, 68, 44];
+let sampleArray = [5, 6, 99, 8, 76, 4, 68, 44];
 
-// function removeAndAdd (sampleArray) {
-//     sampleArray.pop() && sampleArray.push("32");
-//     return sampleArray;
-// }
-// console.log(removeAndAdd(sampleArray));
+function removeAndAdd (sampleArray) {
+    sampleArray.pop() && sampleArray.push("32");
+    return sampleArray;
+}
+console.log(removeAndAdd(sampleArray));
 
 // Question 10
 
@@ -304,11 +304,11 @@
 
 //--------
 
-// function removeAndAdd (sampleArray) {
-//     sampleArray.sort();
-//     return sampleArray;
-// }
-// console.log(removeAndAdd(sampleArray));
+function removeAndAdd (sampleArray) {
+    sampleArray.sort();
+    return sampleArray;
+}
+console.log(removeAndAdd(sampleArray));
 
 // -------------------------------------------------------
 // ----- Questions on JavaScript objects------- //
@@ -316,40 +316,40 @@
 
 // The questions below ( questions 11 to 14) are based on the "evangadiClass" object provided below.
 
-// let evangadiClass = {
-//     lengthOfCourse: "1 Month",
-//     website: "https://www.evangadi.com/",
-//     isChallenging: false,
-//     topicsCovered: ["HTML", "CSS", "Media Query", "JavaScript"],
-//     students: [
-//     {
-//         name: "Abebe",
-//         age: 34,
-//         sex: "M",
-//     },
-//     {
-//         name: "Kebede",
-//         age: 44,
-//         sex: "M",
-//     },
-//     {
-//         name: "Almaz",
-//         age: 27,
-//         sex: "F",
-//     },
-//     {
-//         name: "Challa",
-//         age: 22,
-//         sex: "M",
-//     },
-//     {
-//         name: "Chaltu",
-//         age: 19,
-//         sex: "F",
-//     },
-//     ],
-// };
-// console.log(evangadiClass);
+let evangadiClass = {
+    lengthOfCourse: "1 Month",
+    website: "https://www.evangadi.com/",
+    isChallenging: false,
+    topicsCovered: ["HTML", "CSS", "Media Query", "JavaScript"],
+    students: [
+    {
+        name: "Abebe",
+        age: 34,
+        sex: "M",
+    },
+    {
+        name: "Kebede",
+        age: 44,
+        sex: "M",
+    },
+    {
+        name: "Almaz",
+        age: 27,
+        sex: "F",
+    },
+    {
+        name: "Challa",
+        age: 22,
+        sex: "M",
+    },
+    {
+        name: "Chaltu",
+        age: 19,
+        sex: "F",
+    },
+    ],
+};
+console.log(evangadiClass);
 
 // // Question 11
 
@@ -358,9 +358,9 @@
 
     //-----
 
-// evangadiClass.lengthOfCourse = "5 Month";
-// console.log(evangadiClass.lengthOfCourse);
-// console.log(evangadiClass);
+evangadiClass.lengthOfCourse = "5 Month";
+console.log(evangadiClass.lengthOfCourse);
+console.log(evangadiClass);
 
 // // Question 12
 
@@ -369,9 +369,9 @@
 
     //-----
 
-// evangadiClass.topicsCovered.push("Bootstrap");
-// console.log(evangadiClass.topicsCovered);
-// console.log(evangadiClass);
+evangadiClass.topicsCovered.push("Bootstrap");
+console.log(evangadiClass.topicsCovered);
+console.log(evangadiClass);
 
 // // Question 13
 
@@ -379,31 +379,31 @@
 
     //----- Using For loop
 
-// function aveAge () {
-//     sumAge = 0;
+function aveAge () {
+    sumAge = 0;
 
-//     for (let i = 0; i < evangadiClass.students.length; i++){
-//         sumAge += evangadiClass.students[i].age;
-//     }
+    for (let i = 0; i < evangadiClass.students.length; i++){
+        sumAge += evangadiClass.students[i].age;
+    }
 
-//     return ("Average age: " + sumAge / evangadiClass.students.length);
-// }
-// console.log(aveAge())
+    return ("Average age: " + sumAge / evangadiClass.students.length);
+}
+console.log(aveAge())
 
     //----- Using While loop
 
-// function aveAge () {
-//     sumAge = 0;
-//     i = 0;
+function aveAge () {
+    sumAge = 0;
+    i = 0;
 
-//     while (i < evangadiClass.students.length){
-//         sumAge += evangadiClass.students[i].age;
-//         i++;
-//     };
-//     return sumAge / evangadiClass.students.length;
-// }
+    while (i < evangadiClass.students.length){
+        sumAge += evangadiClass.students[i].age;
+        i++;
+    };
+    return sumAge / evangadiClass.students.length;
+}
 
-// console.log(aveAge());
+console.log(aveAge());
 
 // // Question 14
 
@@ -412,16 +412,16 @@
 
     //-----
 
-// function percentageOfMale () {
-//     male = 0;
-//     for (let i = 0; i < evangadiClass.students.length; i++) {
-//         if (evangadiClass.students[i].sex === "M") {
-//             male += 1
-//         }
-//     }
-//     return ("Male percentage: " + (male / evangadiClass.students.length) * 100);
-// };
-// console.log(percentageOfMale())
+function percentageOfMale () {
+    male = 0;
+    for (let i = 0; i < evangadiClass.students.length; i++) {
+        if (evangadiClass.students[i].sex === "M") {
+            male += 1
+        }
+    }
+    return ("Male percentage: " + (male / evangadiClass.students.length) * 100);
+};
+console.log(percentageOfMale())
 
 //-------------------------------------------------------
 // ----------------- Puzzles ----------------- //
@@ -433,14 +433,14 @@
 
     //-----
 
-// function divOfThree (low, high) {
-//     for (let i = low; i <= high; i++) {
-//         if (i % 3 === 0) {
-//             console.log(i + " div3") 
-//         }else{console.log(i);}
-//     }
-// }
-// divOfThree(1, 30);
+function divOfThree (low, high) {
+    for (let i = low; i <= high; i++) {
+        if (i % 3 === 0) {
+            console.log(i + " div3") 
+        }else{console.log(i);}
+    }
+}
+divOfThree(1, 30);
 
 // // Question 16: The famous coding interview question (FizzBuzz)
 
@@ -448,27 +448,27 @@
 
     //----- the logic right, but this implementation is a bit messy and risky.
 
-// function FizzBuzz () {
-//     for (let i = 1; i <= 100; i++) {
-//         if (i % 3 === 0 && i % 5 !== 0) console.log("Fizz");
-//         if (i % 5 === 0 && i % 3 !== 0) console.log("Buzz");
-//         if (i % 3 === 0 && i % 5 === 0) console.log("FizzBuzz");
-//         if (i % 3 !== 0 && i % 5 !== 0) console.log(i);
-//     }
-// }
-// FizzBuzz()
+function FizzBuzz () {
+    for (let i = 1; i <= 100; i++) {
+        if (i % 3 === 0 && i % 5 !== 0) console.log("Fizz");
+        if (i % 5 === 0 && i % 3 !== 0) console.log("Buzz");
+        if (i % 3 === 0 && i % 5 === 0) console.log("FizzBuzz");
+        if (i % 3 !== 0 && i % 5 !== 0) console.log(i);
+    }
+}
+FizzBuzz()
 
     //-----  this is the clean and correct solution ✅
 
-// function FizzBuzz () {
-//     for (let i = 1; i <= 100; i++){
-//         if (i % 3 === 0 && i % 5 === 0) console.log("FizzBuzz");
-//         else if (i % 3 === 0) console.log("Fizz");
-//         else if (i % 5 === 0) console.log("Buzz");
-//         else console.log(i);
-//     }
-// }
-// FizzBuzz();
+function FizzBuzzs () {
+    for (let i = 1; i <= 100; i++){
+        if (i % 3 === 0 && i % 5 === 0) console.log("FizzBuzz");
+        else if (i % 3 === 0) console.log("Fizz");
+        else if (i % 5 === 0) console.log("Buzz");
+        else console.log(i);
+    }
+}
+FizzBuzzs();
 
 // // Question 19: Evens number
 
