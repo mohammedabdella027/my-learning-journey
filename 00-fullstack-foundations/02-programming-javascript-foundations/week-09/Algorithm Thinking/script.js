@@ -32,7 +32,7 @@ function hello() {
 function sumTwoNum(a, b) {
     return a + b;
 }
-console.log(sumTwoNum(3, 4));
+// console.log(sumTwoNum(3, 4));
 
 // -------------------------------------
 
@@ -62,7 +62,7 @@ console.log(sumTwoNum(3, 4));
 // ---------- Pesudo code to JS------
 
 let frames = (x, y) => {
-    if (isNaN (x) || isNaN (y)) return "please provide only numbers";
+    if (isNaN(x) || isNaN(y)) return "please provide only numbers";
 
     // let yValue = y;
     yValue = y * 60;
@@ -70,9 +70,9 @@ let frames = (x, y) => {
     return (x * yValue + " frame");
 }
 
-console.log(frames(1, 1));
-console.log(frames(10, 1));
-console.log(frames(10, 25));
+// console.log(frames(1, 1));
+// console.log(frames(10, 1));
+// console.log(frames(10, 25));
 
 // ------- QUESTION FIVE / (Two Makes Ten) -------
 
@@ -111,10 +111,10 @@ let makesTen = (a, b) => {
     } else if (parseFloat(a) + parseFloat(b) == 10) {
         return "true"
     } else {
-    return "false"
+        return "false"
     };
 }
-console.log(makesTen(1, 9));
+// console.log(makesTen(1, 9));
 
 // ------- QUESTION SIX / (Movie Theatre Admittance) -------
 
@@ -152,12 +152,12 @@ console.log(makesTen(1, 9));
 let acceptIntoMovie = (age, isSupervised) => {
     if (age >= 15 || isSupervised) {
         return "true"
-    } else if (isNaN (age) || isNaN (isSupervised)) return "please provide only numbers"
+    } else if (isNaN(age) || isNaN(isSupervised)) return "please provide only numbers"
     else {
         return "false"
     };
 }
-console.log(acceptIntoMovie(5, true));
+// console.log(acceptIntoMovie(5, true));
 
 // ------- QUESTION SEVEN / (Century Crisis) -------
 
@@ -189,19 +189,19 @@ console.log(acceptIntoMovie(5, true));
 // ---------- Pesudo code to JS------
 
 let futurePeople = (population, n) => {
-    if (isNaN (population) || isNaN (n)) return "please provide only numbers";
+    if (isNaN(population) || isNaN(n)) return "please provide only numbers";
     n = n * 360;
-    return (parseFloat (population) + parseFloat (n) + " people");
+    return (parseFloat(population) + parseFloat(n) + " people");
 }
-console.log(futurePeople(256, 2));
+// console.log(futurePeople(256, 2));
 
-function futurePeople(population, n) {
+function futurePeoples(population, n) {
     for (let i = 1; i <= 360; i++) {
-    population = population + n;
+        population = population + n;
+    }
+    return population;
 }
-return population;
-}
-console.log(futurePeople(2, 45));
+// console.log(futurePeoples(2, 45));
 
 // ------- QUESTION EIGHT / (Find Out the Leap Year) -------
 
@@ -234,7 +234,7 @@ let leapYear = (year) => {
     if (year % 400 === 0) return true;
     return false;
 }
-console.log(leapYear(2021));
+// console.log(leapYear(2021));
 
 // -------------------------------------
 
@@ -268,7 +268,7 @@ console.log(leapYear(2021));
 let stackBoxes = (n) => {
     return n ** 2;
 }
-console.log(stackBoxes(4));
+// console.log(stackBoxes(4));
 
 // -------------------------------------
 
@@ -298,12 +298,12 @@ console.log(stackBoxes(4));
 
 let middleEarth = (arr) => {
     for (let i = 0; i < arr.length; i++) {
-        if (arr[i] === "Sam" && arr[i + 1] === "Frodo")return true;
+        if (arr[i] === "Sam" && arr[i + 1] === "Frodo") return true;
         if (arr[i] === "Frodo" && arr[i + 1] === "Sam") return true;
     }
     return false;
 }
-console.log(middleEarth(arr = ["Frodo", "Saruman", "Sam"]));
+// console.log(middleEarth(arr = ["Frodo", "Saruman", "Sam"]));
 
 // -------------------------------------------------------------------------------EASY----------------------------------------------------------------------------------------------
 
@@ -338,7 +338,7 @@ let addUp = (n) => {
     }
     return sum;
 }
-console.log(addUp(1000));
+// console.log(addUp(1000));
 
 // ------- QUESTION TWELLVE / (Recursion to Repeat a String n Number of Times) -------
 
@@ -376,14 +376,14 @@ let repetition = (txt, n) => {
     }
     return allTxt;
 }
-console.log(repetition("abb", 5))
+// console.log(repetition("abb", 5))
 
 // -------- OR WITH JS METHOD -------
 
-function repetition2 (txt, n) {
+function repetition2(txt, n) {
     return txt.repeat(n);
 }
-console.log(repetition2("ab",3))
+// console.log(repetition2("ab",3))
 
 // ------- QUESTION TWELLVE / (Return the Highest and Lowest Numbers) -------
 
