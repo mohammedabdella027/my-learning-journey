@@ -401,3 +401,42 @@ function repetition2(txt, n) {
 // All numbers are valid Int32, no need to validate them.
 // There will always be at least one number in the input string.
 // Output string must be two numbers separated by a single space, and highest number is first.
+
+
+// ---------- Pesudo code ------
+
+// # create a function with highLow name and param which is string.
+// # if condition that validate the string is given, and it must be at least one number.
+// # create a variable that stores the lowest number with lowNumber and the highest number with highNumber separetly.
+// # create for loop with 0 initialization, with i <= string.length, and with one increment.
+// # with in that loop create if condition that validate the new number and the last validated number  which is low.
+// # then store the lowest number in the lowNumber varible.
+// # again create for loop with 0 initialization, with i <= string.length, and with one increment.
+// # with in that loop create if condition that validate the new number and the last validated number  which is high.
+// # then store the highest number in the highNumber varible.
+// # lastly return the two numbers by string and separated by a single space, and highest number is first.
+
+// ---------- Pesudo code to JS------
+
+function highLow(string) {
+    if (!string || string.trim().length === 0) {
+        return "plz";
+    }
+
+    let numbers = string.split(" ").map(Number);
+
+    let lowNumber = numbers[0];
+    let highNumber = numbers[0];
+
+    for (let i = 0; i < numbers.length; i++) {
+        if (numbers[i] < lowNumber) lowNumber = numbers[i];
+        if (numbers[i] > highNumber) highNumber = numbers[i];
+    }
+
+    return `${highNumber} ${lowNumber}`;
+}
+
+// console.log(highLow("1 2 3 4 5"));
+// console.log(highLow("1 2 -3 4 5"));
+// console.log(highLow("1 9 3 4 -5"));
+// console.log(highLow("13"));
