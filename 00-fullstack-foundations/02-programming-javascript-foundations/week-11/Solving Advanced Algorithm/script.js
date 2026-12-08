@@ -8,15 +8,15 @@
 
 // ---------- Solution
 
-// function getOnlyEvens (arr) {
-//     allArr = [];
-//     for (let i = 0; i <= arr.length; i++) {
-//         if (i % 2 === 0 && arr[i] % 2 === 0){
-//             allArr += arr[i]
-//         };
-//     };
-//     return Array.from(String(allArr), Number);
-// }
+function getOnlyEvens (arr) {
+    allArr = [];
+    for (let i = 0; i <= arr.length; i++) {
+        if (i % 2 === 0 && arr[i] % 2 === 0){
+            allArr += arr[i]
+        };
+    };
+    return Array.from(String(allArr), Number);
+}
 // console.log(getOnlyEvens([0, 1, 2, 3, 4]));
 // console.log(getOnlyEvens([1, 2, 3, 6, 4, 8]));
 
@@ -30,12 +30,12 @@
 
 // ---------- Solution
 
-// function reverseCompare (num) {
-//     let orgNum = num;
-//     let revNum = num.toString().split('').reverse().join('');
-//     if (orgNum > revNum) return "ok";
-//     else return "Not ok";
-// }
+function reverseCompare (num) {
+    let orgNum = num;
+    let revNum = num.toString().split('').reverse().join('');
+    if (orgNum > revNum) return "ok";
+    else return "Not ok";
+}
 // console.log(reverseCompare(72));
 // console.log(reverseCompare(23));
 
@@ -51,14 +51,14 @@
 
 // ---------- Solution
 
-// function returnFactorial (num) {
-//     if (num === 0) return 1;
-//     let outputs = 1;
-//     for (let i = 1; i <= num; i++) {
-//         outputs *= i;
-//     }
-//     return outputs;
-// }
+function returnFactorial (num) {
+    if (num === 0) return 1;
+    let outputs = 1;
+    for (let i = 1; i <= num; i++) {
+        outputs *= i;
+    }
+    return outputs;
+}
 // console.log(returnFactorial(5));
 // console.log(returnFactorial(6));
 // console.log(returnFactorial(0));
@@ -74,14 +74,14 @@
 
 // ---------- Solution
 
-// function checkMeera (arr) {
-//     for (let i = 0; i < arr.length; i++){
-//         if (arr.includes(arr[i] * 2)){
-//             return "I am NOT a Meera array"
-//         } 
-//     }
-//     return "I am a Meera array"
-// }
+function checkMeera (arr) {
+    for (let i = 0; i < arr.length; i++){
+        if (arr.includes(arr[i] * 2)){
+            return "I am NOT a Meera array"
+        } 
+    }
+    return "I am a Meera array"
+}
 // console.log(checkMeera([10, 4, 0, 5]));
 // console.log(checkMeera([7, 4, 9]));
 // console.log(checkMeera([1, -6, 4, -3]));
@@ -94,20 +94,20 @@
 
 // ---------- Solution
 
-// function isDual (arr) {
-//     let count = {};          
+function isDual (arr) {
+    let count = {};          
 
-//     for (let i = 0; i < arr.length; i++){
-//         if (count[arr[i]]) {
-//             count[arr[i]] = count[arr[i]] + 1;
-//         } else count[arr[i]] = 1;
-//     };
+    for (let i = 0; i < arr.length; i++){
+        if (count[arr[i]]) {
+            count[arr[i]] = count[arr[i]] + 1;
+        } else count[arr[i]] = 1;
+    };
 
-//     for (let key in count) {
-//         if (count[key] !== 2) return 0;
-//     }
-//     return 1;
-// }
+    for (let key in count) {
+        if (count[key] !== 2) return 0;
+    }
+    return 1;
+}
 // console.log(isDual([1, 2, 1, 3, 3, 2]));
 // console.log(isDual([2, 5, 2, 5, 5]));
 
