@@ -8,10 +8,10 @@
 
 // ---------- Solution
 
-function getOnlyEvens (arr) {
+function getOnlyEvens(arr) {
     allArr = [];
     for (let i = 0; i <= arr.length; i++) {
-        if (i % 2 === 0 && arr[i] % 2 === 0){
+        if (i % 2 === 0 && arr[i] % 2 === 0) {
             allArr += arr[i]
         };
     };
@@ -30,7 +30,7 @@ function getOnlyEvens (arr) {
 
 // ---------- Solution
 
-function reverseCompare (num) {
+function reverseCompare(num) {
     let orgNum = num;
     let revNum = num.toString().split('').reverse().join('');
     if (orgNum > revNum) return "ok";
@@ -51,7 +51,7 @@ function reverseCompare (num) {
 
 // ---------- Solution
 
-function returnFactorial (num) {
+function returnFactorial(num) {
     if (num === 0) return 1;
     let outputs = 1;
     for (let i = 1; i <= num; i++) {
@@ -74,11 +74,11 @@ function returnFactorial (num) {
 
 // ---------- Solution
 
-function checkMeera (arr) {
-    for (let i = 0; i < arr.length; i++){
-        if (arr.includes(arr[i] * 2)){
+function checkMeera(arr) {
+    for (let i = 0; i < arr.length; i++) {
+        if (arr.includes(arr[i] * 2)) {
             return "I am NOT a Meera array"
-        } 
+        }
     }
     return "I am a Meera array"
 }
@@ -94,10 +94,10 @@ function checkMeera (arr) {
 
 // ---------- Solution
 
-function isDual (arr) {
-    let count = {};          
+function isDual(arr) {
+    let count = {};
 
-    for (let i = 0; i < arr.length; i++){
+    for (let i = 0; i < arr.length; i++) {
         if (count[arr[i]]) {
             count[arr[i]] = count[arr[i]] + 1;
         } else count[arr[i]] = 1;
@@ -121,3 +121,19 @@ function isDual (arr) {
 // ■ digitalClock(87000) as "00:10:00" It's 00:10 next day.
 
 // ---------- Solution
+
+function digitalClock(totalSeconds) {
+    let hours = Math.floor(totalSeconds / 3600) % 24;
+    let minutes = Math.floor((totalSeconds % 3600) / 60);
+    let seconds = totalSeconds % 60;
+
+    let hh = String(hours).padStart(2, '0');
+    let mm = String(minutes).padStart(2, '0');
+    let ss = String(seconds).padStart(2, '0');
+
+    return `${hh}:${mm}:${ss}`;
+}
+
+console.log(digitalClock(5025));  // "01:23:45"
+console.log(digitalClock(61201)); // "17:00:01"
+console.log(digitalClock(87000)); // "00:10:00"
