@@ -134,6 +134,6 @@ function digitalClock(totalSeconds) {
     return `${hh}:${mm}:${ss}`;
 }
 
-console.log(digitalClock(5025));  // "01:23:45"
-console.log(digitalClock(61201)); // "17:00:01"
-console.log(digitalClock(87000)); // "00:10:00"
+// console.log(digitalClock(5025));  // "01:23:45"
+// console.log(digitalClock(61201)); // "17:00:01"
+// console.log(digitalClock(87000)); // "00:10:00"
